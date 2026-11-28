@@ -1,0 +1,6 @@
+*.zip
+*.tar.gz
+*.jar
+*.log
+__pycache__/
+dist/
